@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>POST ACTION ATTRIBUTE</title>
+</head>
+<body>
+    <header>
+        <h1> Post Action Attribute</h1>
+    </header>
+
+
+    <main>
+        <section>
+            <h2>http://localhost:3002/send/</h2>
+            <p> This will not work for Github Pages site. "localhost"
+                means the computer running the browser rather than Github's servers
+                or the developer's computer. Therefore, when a visitor submits the form, 
+                their browser tries to send the data to port 3002 on their own device, 
+                where there is normally no server listening, so the request fails.</p>
+
+             <p>It can work during development if you are running a server on port 3002 on the same computer as
+                 the browser. GitHub Pages cannot run that server for you, since it only hosts static files.</p>
+        </section>
+
+        <section>
+            <h2>https://dry-bayou-18746.herokuapp.com/send/</h2>
+            <p>This works on Githib Pages because it is a public address.
+                The browser sends the form data over HTTPS to a server hosted on
+                Heroku, which the processes the request leaving Github Pages to deliver
+                the HTML page containint the form. It only works if the Heroku app is running
+                and accepts POST requests at /send/.
+            </p>
+        </section>
+    </main>
+
+    <footer>
+    <p>Comparison of form action URLs on GitHub Pages</p>
+  </footer>
+</body>
+</html>
